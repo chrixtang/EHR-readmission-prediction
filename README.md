@@ -7,7 +7,6 @@ modelling spectrum — from an interpretable linear baseline to a deep sequence 
 treats the problem the way a real clinical decision-support tool would: imbalanced classes,
 interpretability, and a sensible precision/recall trade-off.
 
-**Team:** Yip Tsz Lun · Tang Wai Shing · Liu Jiajun · Ho Nok Ching · Leung Ho Chin
 **Stack:** Python · scikit-learn · TensorFlow / Keras · pandas · NumPy · Matplotlib · seaborn
 
 ---
